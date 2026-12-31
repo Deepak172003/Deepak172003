@@ -44,8 +44,15 @@ CMS & Tools
 - Improve problem-solving and programming skills.
 - Develop production-ready applications.
 
+Currently Learning
+- Advanced React.js
+- Backend Development
+- Database Optimization
+- REST APIs
+
  🤝 Let's Connect
 
 - GitHub: https://github.com/Deepak172003
+- linkedin: https://www.linkedin.com/in/deepakksingh17/
 
 Thanks for visiting my profile!
